@@ -14,4 +14,4 @@ What you have to do is:
 4. Save your deployment
 5. Hit **Deploy**
 6. For the chosen URL to work, you need to create an A DNS record in the domain, pointing to the IP that is assigned to your deployment.
-![image](https://github.com/jclapadula/docker-deploy/assets/5720713/c3b2e7ec-3b5d-43a9-b63f-3a851270f5cd)
+![First deployment with URL and IP](https://github.com/jclapadula/docker-deploy/assets/5720713/3f1751f3-6c4a-42c4-9def-6aba5bec3c56)
