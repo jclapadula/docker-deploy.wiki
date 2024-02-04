@@ -15,3 +15,5 @@ What you have to do is:
 5. Hit **Deploy**
 6. For the chosen URL to work, you need to create an A DNS record in the domain, pointing to the IP that is assigned to your deployment.
 ![First deployment with URL and IP](https://github.com/jclapadula/docker-deploy/assets/5720713/3f1751f3-6c4a-42c4-9def-6aba5bec3c56)
+
+🚀 Thats it! The services you deployed should be working by now
