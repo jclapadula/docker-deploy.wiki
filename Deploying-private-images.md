@@ -30,4 +30,5 @@ Read [here](Deploying-private-images-‐-Built-in-Github)
 
 ## Reference your image
 
-...WIP
+Now you only need to reference your image in your Docker Compose file:
+![image](https://github.com/jclapadula/docker-deploy/assets/5720713/1c75ebb1-14a9-42d1-b9e0-fdb084bbdb1c)
