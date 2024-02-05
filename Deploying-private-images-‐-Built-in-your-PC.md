@@ -18,3 +18,7 @@ Now that the image is built and in you local registry, is time to push it to the
 
 `docker login registry.dockerdeploy.cloud/yourNamespace`  
 `docker push registry.dockerdeploy.cloud/yourNamespace/myapp`
+
+  
+
+Now you are ready to use your image in you deployment. [Back to the guide](Deploying-private-images)
