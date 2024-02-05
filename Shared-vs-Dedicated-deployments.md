@@ -1,0 +1,3 @@
+In Shared deployments you share a VM with other users and you have to specify limits (CPU and Memory) for each of your services.
+
+In Dedicated deployments, you get a whole VM with it's own IP. **Soon**, you will be able to deploy without specifing limits, so the limits are shared freely between the services and not preset.
