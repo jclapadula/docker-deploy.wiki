@@ -22,11 +22,11 @@ Your image must be built for the arm64 architecture. You can do that by building
 
 #### Building and publish from your computer
 
-Read[here](Deploying-private-images-‐-Built-in-your-PC)
+Read [here](Deploying-private-images-‐-Built-in-your-PC)
 
 #### Building and publish from Github
 
-Read[here](Deploying-private-images-‐-Built-in-Github)
+Read [here](Deploying-private-images-‐-Built-in-Github)
 
 ## Reference your image
 
