@@ -4,4 +4,4 @@ In Dedicated deployments, you get a whole VM with it's own IP, so you are comple
 In the next months, dedicated deployments will allow to:
 * Not specify limits for your services and let them dynamically share resources
 * Get more control over the VM
-* Expose non-HTTP services
+* Expose non-HTTP services (like SQL DBs)
