@@ -31,6 +31,8 @@ Follow the instructions in this page [Deploying private images - Build in your P
 Once your image is pushed to your private registry, you can continue to create your Compose file.
 You can do it directly in the [Create Deployment](https://dockerdeploy.cloud/dashboard/deployments/create/) page on Docker Deploy.  
 
+Fill the name of your deployment, the URL where it will be accessible, the size of the deployment (XS is a good to test it) and lastly your compose file:  
+
 The minimum Docker Compose file will look like this:
 ```
 services:
