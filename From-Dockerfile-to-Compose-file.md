@@ -55,3 +55,8 @@ It says:
 Now you can click on Create.
 
 ## Deploy it
+Now that your deployment is created your are missing only two things:
+1. Add a DNS A record that points the URL you chosen for your app to the IP shown in your deployment page. 
+2. Press "Deploy"
+
+That's it, you app should be live now. If not, check if you missed something or [contact me](mailto:juan@dockerdeploy.cloud)
