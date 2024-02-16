@@ -14,4 +14,4 @@ In the action where you build and push the image:
 2. Dont forget to add the proper tag to your image so it's pushed to your private registry. In ```docker/build-push-action@v5``` you would have something like: ```tags: registry.dockerdeploy.cloud/youNamespace/myapp```
 
   
-Now you are ready to use your image in you deployment. [Back to the guide](Deploying-private-images)
+Now you are ready to use your image in you deployment
