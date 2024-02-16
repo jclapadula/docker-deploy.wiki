@@ -27,8 +27,29 @@ Keep this data around as we will need it soon.
 
 Follow the instructions in this page [Deploying private images - Build in your PC](Deploying-private-images-%E2%80%90-Built-in-your-PC)
 
-
-
 ## Create your Compose file
+Once your image is pushed to your private registry, you can continue to create your Compose file.
+You can do it directly in the [Create Deployment](https://dockerdeploy.cloud/dashboard/deployments/create/) page on Docker Deploy.  
+
+The minimum Docker Compose file will look like this:
+```
+services:
+  app:
+    # Replace yourNamespace with your namespace as shown in Docker Deploy
+    image: registry.dockerdeploy.cloud/yourNamespace/yourapp
+    ports:
+      - "80:80"
+    deploy:
+      resources:
+        limits:
+          cpus: "0.5"
+          memory: 1g
+```
+It says:
+1. You have a service called "app", and it's image is `registry.dockerdeploy.cloud/yourNamespace/yourapp`.
+2. Your app exposes the port 80 and it will be published also in the port 80 to the world. This notation is `host-port:container-port`. So if your app is exposing a different port, change the right part from "80" to the correct one.
+3. You app is limited to 0.5 CPUs and 1 GB of memory. For more resources, pick a different Deployment size and adjust the values here.
+
+
 
 ## Deploy it
