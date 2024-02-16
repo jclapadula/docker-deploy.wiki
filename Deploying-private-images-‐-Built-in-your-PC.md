@@ -21,4 +21,4 @@ Now that the image is built and in you local registry, is time to push it to the
 
   
 
-Now you are ready to use your image in you deployment. [Back to the guide](Deploying-private-images)
+Now you are ready to use your image in you deployment.
