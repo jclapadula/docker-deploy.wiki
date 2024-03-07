@@ -6,8 +6,7 @@ Note that a Dockerfile and a Docker Compose file are not the same thing. [Here](
 To be able to deploy your app, your will first need the following:
 1. An app that runs.
 2. A Dockerfile that builds your image properly
-3. A [domain](https://en.wikipedia.org/wiki/Domain_name) where your app will be reached
-4. An account in dockerdeploy.cloud
+3. An account in dockerdeploy.cloud
 
 If something in this list is missing, go fix/get it first and then come back!
 
@@ -55,8 +54,6 @@ It says:
 Now you can click on Create.
 
 ## Deploy it
-Now that your deployment is created your are missing only two things:
-1. Add a DNS A record that points the URL you chosen for your app to the IP shown in your deployment page. 
-2. Press "Deploy"
+Now that your deployment is created you only have to press "Deploy".
 
 That's it, you app should be live now. If not, check if you missed something or [contact me](mailto:juan@dockerdeploy.cloud)
