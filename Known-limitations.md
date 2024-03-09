@@ -1,2 +1,0 @@
-The following are the current known limitations in Docker Deploy:
-* Only HTTP services can be exposed. Services that use other protocol can run in a deployment, but cannot be exposed. E.g. PostgreSQL or MariaDB
